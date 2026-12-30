@@ -1,0 +1,41 @@
+{
+  "author": "Muse",
+  "build": {
+    "appId": "com.kitchen.cad",
+    "files": [
+      "main.js",
+      "preload.js",
+      "gallery-pack.js",
+      "app/**",
+      "!app/**/*.bak*",
+      "!app/*backup*",
+      "package.json"
+    ],
+    "nsis": {
+      "artifactName": "KitchenCAD-Setup-${version}.exe",
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "deleteAppDataOnUninstall": false,
+      "oneClick": true,
+      "perMachine": false,
+      "shortcutName": "厨房画图"
+    },
+    "productName": "厨房画图",
+    "win": {
+      "target": "nsis",
+      "signExecutable": false
+    }
+  },
+  "description": "厨房画图 - 商用厨房布局绘图",
+  "devDependencies": {
+    "electron": "33.4.11",
+    "electron-builder": "^26.0.0"
+  },
+  "license": "UNLICENSED",
+  "main": "main.js",
+  "name": "kitchen-cad",
+  "scripts": {
+    "dist": "electron-builder --win nsis"
+  },
+  "version": "5.4.0"
+}

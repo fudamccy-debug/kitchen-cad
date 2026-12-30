@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.89 595.28] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 834 >>
+stream
+120 180 425.197 283.465 re S
+170 230 255.118 113.386 re S
+512.52 390 m 512.52 413.483 493.483 432.52 470 432.52 c 446.517 432.52 427.48 413.483 427.48 390 c 427.48 366.517 446.517 347.48 470 347.48 c 493.483 347.48 512.52 366.517 512.52 390 c h S
+120 132 m 120 148 l S 545.197 132 m 545.197 148 l S 120 140 m 545.197 140 l S
+BT /F1 12 Tf 1 0 0 1 314.6 146 Tm (3000) Tj ET
+72 180 m 88 180 l S 72 463.465 m 88 463.465 l S 80 180 m 80 463.465 l S
+BT /F1 12 Tf 0 1 -1 0 72 303.7 Tm (2000) Tj ET
+170 197 m 170 213 l S 425.118 197 m 425.118 213 l S 170 205 m 425.118 205 l S
+BT /F1 12 Tf 1 0 0 1 279.6 211 Tm [(18) 20 (00)] TJ ET
+447 230 m 463 230 l S 447 343.38599999999997 m 463 343.38599999999997 l S 455 230 m 455 343.38599999999997 l S
+BT /F1 12 Tf 0 1 -1 0 447 268.7 Tm (800) Tj ET
+BT /F1 14 Tf 1 0 0 1 120 90 Tm (KITCHEN 1:20) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000212 00000 n 
+0000000344 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1228
+%%EOF

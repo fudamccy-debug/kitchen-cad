@@ -1,0 +1,38 @@
+{
+ "truth": {
+  "k": 20,
+  "room_mm": [
+   3000,
+   2000
+  ],
+  "equip_mm": [
+   1800,
+   800
+  ],
+  "circle_d_mm": 600,
+  "dims": [
+   3000,
+   2000,
+   1800,
+   800
+  ],
+  "cm_nested_k": 40,
+  "page2_room_mm": [
+   2400,
+   1600
+  ],
+  "page2_dims": [
+   2400,
+   1600
+  ]
+ },
+ "files": {
+  "pdf-room-3000x2000-plain.pdf": 1412,
+  "pdf-room-3000x2000-flate.pdf": 941,
+  "pdf-room-cm-nested.pdf": 959,
+  "pdf-room-hex-text.pdf": 949,
+  "pdf-room-clip.pdf": 975,
+  "pdf-2pages.pdf": 1359,
+  "pdf-room-dim-format.pdf": 945
+ }
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+out/
+data/
+*.log
+*.zip
+*.exe
+*.dwg
+*.keystore
+*.pem
+*.key
+.env
+.env.*
+gallery-pack/
+dxf-out/
+图库下载/
